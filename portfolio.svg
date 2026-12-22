@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210">
+<title>Dharam Dev Basumatary | Software Engineering and Business Intelligence</title>
+<defs><linearGradient id="bg"><stop stop-color="#09182c"/><stop offset="1" stop-color="#103858"/></linearGradient><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#9adfff" opacity=".24"/></pattern></defs>
+<rect width="1100" height="210" rx="19" fill="url(#bg)"/><rect x="660" width="430" height="210" fill="url(#grid)"/>
+<g fill="none" stroke="#56b4ff" stroke-width="1.5" opacity=".55">
+<path d="M650 185 Q790 185 883 93 T1100 45"/><path d="M650 181 Q790 173 883 98 T1100 53"/><path d="M650 177 Q790 161 883 103 T1100 61"/><path d="M650 173 Q790 149 883 108 T1100 69"/><path d="M650 169 Q790 137 883 113 T1100 77"/><path d="M650 165 Q790 125 883 118 T1100 85"/><path d="M650 161 Q790 113 883 123 T1100 93"/><path d="M650 157 Q790 101 883 128 T1100 101"/><path d="M650 153 Q790 89 883 133 T1100 109"/><path d="M650 149 Q790 77 883 138 T1100 117"/><path d="M650 145 Q790 65 883 143 T1100 125"/><path d="M650 141 Q790 53 883 148 T1100 133"/><path d="M650 137 Q790 41 883 153 T1100 141"/>
+</g><path d="M690 163 Q762 33 875 100 T1099 23" fill="none" stroke="#57e4ce" stroke-width="3"/>
+<g fill="#57e4ce"><circle cx="690" cy="163" r="6"/><circle cx="875" cy="100" r="7"/></g>
+<g font-family="Arial, sans-serif"><text x="48" y="55" fill="#63e6d3" font-size="17" letter-spacing="4">PROJECT PORTFOLIO</text><text x="45" y="116" font-weight="bold" fill="#f6fbff" font-size="48">Dharam Dev Basumatary</text><text x="48" y="162" font-size="24" fill="#bcd6f2">Software Engineering / Business Intelligence</text></g></svg>
