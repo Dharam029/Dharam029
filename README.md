@@ -1,4 +1,4 @@
-![Dharam Dev Basumatary — Software Engineering and Business Intelligence](https://raw.githubusercontent.com/Dharam029/Dharam029/main/portfolio.svg)
+![Dharam Dev Basumatary — Software Engineering and Business Intelligence](https://raw.githubusercontent.com/Dharam029/Dharam029/main/portfolio.svg?v=2)
 
 [Projects](#projects) · [Coursework](#coursework) · [Run an example](#run-an-example) · [LinkedIn](https://www.linkedin.com/in/dharam-dev-basumatary-b3436228b) · [Email](mailto:chanjuan1133@gmail.com)
 
