@@ -1,6 +1,6 @@
 ![Dharam Dev Basumatary — Software Engineering and Business Intelligence](https://raw.githubusercontent.com/Dharam029/Dharam029/main/portfolio.svg?v=2)
 
-[Projects](#projects) · [Coursework](#coursework) · [Run an example](#run-an-example) · [LinkedIn](https://www.linkedin.com/in/dharam-dev-basumatary-b3436228b) · [Email](mailto:chanjuan1133@gmail.com)
+[Projects](#projects) · [Learning journal](https://github.com/Dharam029/Daily-Learning) · [Coursework](#coursework) · [Run an example](#run-an-example) · [LinkedIn](https://www.linkedin.com/in/dharam-dev-basumatary-b3436228b) · [Email](mailto:chanjuan1133@gmail.com)
 
 I’m Dharam, a final-year Computer Science and Engineering student at **CIT Kokrajhar** (B.Tech, 2027). I build tools for comparing markets and managing bookings and records. I’m interested in business strategy in Asia and learning Mandarin (普通话).
 
@@ -29,3 +29,9 @@ I’m Dharam, a final-year Computer Science and Engineering student at **CIT Kok
 3. Compare the top three suppliers’ combined share. Which product relies more on a few suppliers?
 
 [Read the walkthrough](https://github.com/Dharam029/Trade-Intelligence/blob/main/docs/MARKET_FINDER.md) · [Explore the ranking code](https://github.com/Dharam029/Trade-Intelligence/blob/main/trade_intel/ranking.py)
+
+## Learning activity
+
+[![Current streak, best streak and animated GitHub contribution calendar](https://raw.githubusercontent.com/Dharam029/Daily-Learning/activity/activity.svg)](https://github.com/Dharam029/Daily-Learning)
+
+[Browse my study notes](https://github.com/Dharam029/Daily-Learning) · Streaks count consecutive active days on my public GitHub calendar over the past year.
