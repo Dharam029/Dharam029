@@ -1,50 +1,31 @@
-<div align="center">
+![Dharam Dev Basumatary — Software Engineering and Business Intelligence](https://raw.githubusercontent.com/Dharam029/Dharam029/main/portfolio.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=header" />
+[Projects](#projects) · [Coursework](#coursework) · [Run an example](#run-an-example) · [LinkedIn](https://www.linkedin.com/in/dharam-dev-basumatary-b3436228b) · [Email](mailto:chanjuan1133@gmail.com)
 
-### Hi, I'm Dharam
-`CS Student` &nbsp;·&nbsp; `Builder` &nbsp;·&nbsp; `Kokrajhar, Assam`
+I’m Dharam, a final-year Computer Science and Engineering student at **CIT Kokrajhar** (B.Tech, 2027). I build tools for comparing markets and managing bookings and records. I’m interested in business strategy in Asia and learning Mandarin (普通话).
 
-</div>
+## Projects
 
----
+| Project | What you can explore | Built with |
+| --- | --- | --- |
+| [Trade Intelligence](https://github.com/Dharam029/Trade-Intelligence) | Compare suppliers and trade flows across India, China and ASEAN. | Python, Streamlit, Pandas |
+| [CompetitorIQ](https://github.com/Dharam029/Competitor-Analysis-Market-Entry-Report-System) | Compare competitors’ prices and export a market entry report. | Node.js, SQLite, Socket.IO |
+| [SkyBook](https://github.com/Dharam029/Flight-Booking) | Follow a flight booking from route selection to administration. | React, Express, SQLite |
+| [MediRecord](https://github.com/Dharam029/Decentralized-MedicalRecord-System) | Explore how patients grant time-limited access to records. | React, Solidity, IPFS |
+| [Parallax Website](https://github.com/Dharam029/Parallax-Website) | Inspect how layered images create depth in the browser. | HTML, CSS, JavaScript |
 
-**About**
+## Coursework
 
-I am a final-year Computer Science student who builds business-facing software.  
-My projects sit at the intersection of **technology and strategy** — market intelligence tools,  
-operations systems, and data governance platforms.
+- **Data analysis** · Review the [trade data methodology](https://github.com/Dharam029/Trade-Intelligence/blob/main/docs/DATA_METHODOLOGY.md), [architecture](https://github.com/Dharam029/Trade-Intelligence/blob/main/docs/ARCHITECTURE.md) and [automated tests](https://github.com/Dharam029/Trade-Intelligence/tree/main/tests).
+- **Software requirements** · Compare [SkyBook’s specification](https://github.com/Dharam029/Flight-Booking/blob/main/Flight%20Management%20System%20SRS.pdf) with the [backend implementation](https://github.com/Dharam029/Flight-Booking/tree/main/backend).
+- **Access control** · Read the [MediRecord report](https://github.com/Dharam029/Decentralized-MedicalRecord-System/blob/main/MedRec.pdf) alongside the [system design](https://github.com/Dharam029/Decentralized-MedicalRecord-System#readme).
 
-Currently learning **普通话 (Mandarin Chinese)** — slowly but seriously.
+## Run an example
 
----
+**How concentrated is India’s tea supply?** Try the saved example in Trade Intelligence without an API key.
 
-**Projects**
+1. Follow the [Windows setup guide](https://github.com/Dharam029/Trade-Intelligence#start-on-windows) and open **Market Opportunity Finder**.
+2. Switch between tea product codes **090230** and **090240**.
+3. Compare the top three suppliers’ combined share. Which product relies more on a few suppliers?
 
-| Project | Focus | Stack |
-|---|---|---|
-| [CompetitorIQ](https://github.com/Dharam029/Competitor-Analysis-Market-Entry-Report-System) | Market intelligence & SWOT analysis | Node.js · Express · SQLite · Chart.js |
-| [SkyBook](https://github.com/Dharam029/Decentralized-MedicalRecord-System) | Flight operations & booking system | React · Node.js · Express · SQLite |
-| [MediRecord](https://github.com/Dharam029/Decentralized-MedicalRecord-System) | Decentralised healthcare governance | Ethereum · IPFS · Node.js · MySQL |
-
----
-
-**Currently**
-
-```yaml
-studying   : B.Tech CSE — CIT Kokrajhar (2027)
-learning   : Mandarin Chinese · Business strategy
-building   : Toward a management career in Asia-Pacific
-```
-
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=white)](https://github.com/Dharam029)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=flat-square&logo=linkedin&logoColor=0A66C2)](www.linkedin.com/in/dharam-dev-basumatary-b3436228b)
-[![Email](https://img.shields.io/badge/Email-1a1a1a?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:chanjuan1133@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=80&section=footer" />
-
-</div>
+[Read the walkthrough](https://github.com/Dharam029/Trade-Intelligence/blob/main/docs/MARKET_FINDER.md) · [Explore the ranking code](https://github.com/Dharam029/Trade-Intelligence/blob/main/trade_intel/ranking.py)
